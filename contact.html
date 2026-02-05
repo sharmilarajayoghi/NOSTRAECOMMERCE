@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>
+        Nostra
+    </title>
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!--My Css-->
+    <link rel="stylesheet" href="style.css">
+    <!--Font awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<!--Navbar-->
+<nav class="Navbar">
+    <h1>Nostra</h1>
+    <div class="Navbar-links">
+        <p class="navbar-link"><a href="index.html">Home</a></p>
+        <p class="navbar-link"><a href="collection.html">Collections</a>
+        <p class="navbar-link"><a href="contact.html">Contact</a></p>
+        </p>
+    </div>
+
+
+    <div class="Navbar-menu-toggle" onclick="showNavbar()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</nav>
+
+<!--side Navbar-->
+<div class="side-navbar">
+    <p style="text-align:right;" onclick="closeNavbar()">
+        <i class="fa-solid fa-xmark"></i>
+    </p>
+
+    <div class="side-navbar-links">
+        <p class="side-navbar-link"><a href="index.html">Home</a></p>
+        <p class="side-navbar-link"><a href="collection.html">Collections</a>
+        <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+        </p>
+    </div>
+</div>
+<div class ="container">
+    <form action="/action_page.php">
+
+    <h2>Contact Us</h2>
+    <br>
+    <label for="fname"></label>First Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Your name...">
+
+    <lable for="lname">Last Name</lable>
+    <input type="text" id="lname" name="lastname" placeholder="Your name...">
+
+    <label for="email">Email</label>
+    <input type="text" id="email" name="email" placeholder="Enter Email" required>
+
+    <label for ="Message">Subject</label>
+    <textarea id="Message" name="Message" placeholder="Write Something...'" style="height: 200px;"></textarea>
+     
+<input type="submit" value="submit">
+</form>
+</div>
+</form>
+
+<!--Footer-->
+<div class="footer">
+    <div class="footer-container">
+        <div class="footer-box-1">
+            <h2 class="headingText">Nostra</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione ut, voluptas adipisci dicta et aliquid
+                libero rerum beatae veniam illum mollitia voluptatem, ipsum earum inventore,</p>
+            <div class="footer-icon-container">
+                <i class="fa-brands fa-instagram" style="color:#ffffff;"></i>
+                <i class="fa-brands fa-twitter" style="color:#ffffff;"></i>
+                <i class="fa-brands fa-facebook" style="color:#ffffff;"></i>
+            </div>
+        </div>
+    </div>
+</div>
+<p>@2024 Nostra.com</p>
+</div>
+<script src="collection.js"></script>
+
+</html>
